@@ -4,14 +4,12 @@ import Ncomp from './Ncomp'
 const NNcomp = () => {
   return (
      <>
-    <div>
+    
         <h1>ParentComp</h1>
-    <Ncomp flower= "lilly" food = "rice" colour></Ncomp>
-    </div>
+    <Ncomp flower= "lilly" food = "rice" colour = "blue" song = "nnnn" film = "njj"></Ncomp>
+    
     </>
   )
 }
 
 export default NNcomp
-
-flower,food,colour,song,film

@@ -1,21 +1,36 @@
-import React from 'react'
-import Sample from './components/Sample'
-import Model from './components/Model'
-import Ccomp from './components/Ccomp'
-import Pcomp from './components/Pcomp'
-import Counter from './components/Counter'
+import React from 'react' 
+
 
 const App = () => {
   return (
-    <>
-    <Sample></Sample>
-    <Model></Model>
-    
-    <Pcomp></Pcomp>
-    <Counter></Counter>
-    </>
+   <>
+<>
+      <BrowserRouter>
+        <nav>
+          <Link to="/">Home</Link> |{" "}
+          <Link to="/about">About</Link> |{" "}
+          <Link to="/contact">Contact</Link>
+        </nav>
 
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/contact" element={<ContactPage />} />
+        </Routes>
+      </BrowserRouter>
+    </>   
+   
+
+   
+     </>
+     
+     
+     
+  
   )
 }
 
 export default App
+
+
+
